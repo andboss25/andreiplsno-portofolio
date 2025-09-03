@@ -4,8 +4,142 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Test</title>
+    <style>
+
+        @import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap');
+
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: black;
+            color: white;
+            font-family: Almarai;
+        }
+
+        p,a,span {
+            margin : 0px 5px;
+            font-size: 20px;
+            transition: all 0.2s;
+        }
+
+        p:hover,a:hover,span:hover {
+            font-size: 25px;
+        }
+
+        .portofolio-title {
+            font-size: 30px;
+        }
+
+        .portofolio-title:hover{
+            font-size: 35px;
+        }
+
+        .shit-i-created {
+            font-size: 25px;
+        }
+
+        .shit-i-created:hover{
+            font-size: 30px;
+        }
+
+        .project-list {
+            padding: 10px;
+            margin-top: 10px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            column-gap: 10px;
+            row-gap: 10px;
+        }
+
+        .project {
+            padding: 10px;
+            border: solid;
+            border-color: white;
+            border-radius: 4px;
+            border-width: 1px;
+            width: 95%;
+        }
+
+        .project-title {
+            font-size: 30px;
+            margin-bottom: 5px;
+        }
+
+        .project-title:active {
+            opacity: 0.8;
+        }
+
+        .project-description{
+            margin-bottom: 5px;
+            color: rgb(229, 229, 229);
+        }
+
+        .project-status {
+            margin-top: 5px;
+        }
+
+        .project-title:hover {
+            font-size: 35px;
+        }
+
+        .project-status-tag {
+            padding: 3px;
+            background-color: rgb(20, 20, 20);
+            font-size: 15px;
+            border-radius: 4px;
+        }
+
+        .project-status-tag:hover {
+            font-size: 20px;
+            padding: 5px;
+        }
+
+        .project-status-container {
+            margin: 10px 0px;
+        }
+
+        .project-status-active {
+            background-color: rgb(0, 201, 0);
+        }
+
+        .project-status-rewriten {
+            background-color: rgb(255, 170, 0);
+        }
+
+        @media (max-width:1000px) {
+            .project-list {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width:600px) {
+            .project-list {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+    </style>
 </head>
 <body>
-    <h1>This is a test page ill add stuff here</h1>
+    <p class="portofolio-title">Andreiplsno's cool ass portofolio<p>
+    <p>I am a anti-furry web developer (mostly backend but i wanna do full stack) and i am training to become a cybersecurity researcher!</p>
+
+    <p class="shit-i-created">Shit i've created:</p>
+    <div class="project-list">
+        <div class="project" id="af-forums" onclick="AfForums()">
+            <p class="project-title">Anti-furry forums</p>
+            <p class="project-description">Anti-furry forums is a open source forums page dedicated to anti-furries:</p>
+            <a class="project-link" href="https://forums.af-comms.net/">https://forums.af-comms.net/</a>
+            <p class="project-status">Status:</p> 
+            <div class="project-status-container">
+                <span class="project-status-tag project-status-active">Active</span> <span class="project-status-tag project-status-rewriten">Being Re-written...</span>
+        </div>
+    </div>
+    <script>
+        function AfForums() {
+            document.location.href = "projects/anti-furry-forums.html"
+        }
+    </script>
 </body>
 </html>
