@@ -3,143 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Test</title>
-    <style>
-
-        @import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap');
-
-        body {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            background-color: black;
-            color: white;
-            font-family: Almarai;
-        }
-
-        p,a,span {
-            margin : 0px 5px;
-            font-size: 20px;
-            transition: all 0.2s;
-        }
-
-        p:hover,a:hover,span:hover {
-            font-size: 25px;
-        }
-
-        .portofolio-title {
-            font-size: 30px;
-        }
-
-        .portofolio-title:hover{
-            font-size: 35px;
-        }
-
-        .shit-i-created {
-            font-size: 25px;
-        }
-
-        .shit-i-created:hover{
-            font-size: 30px;
-        }
-
-        .project-list {
-            padding: 10px;
-            margin-top: 10px;
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            column-gap: 10px;
-            row-gap: 10px;
-        }
-
-        .project {
-            padding: 10px;
-            border: solid;
-            border-color: white;
-            border-radius: 4px;
-            border-width: 1px;
-            width: 95%;
-        }
-
-        .project-title {
-            font-size: 30px;
-            margin-bottom: 5px;
-        }
-
-        .project-title:active {
-            opacity: 0.8;
-        }
-
-        .project-description{
-            margin-bottom: 5px;
-            color: rgb(229, 229, 229);
-        }
-
-        .project-status {
-            margin-top: 5px;
-        }
-
-        .project-title:hover {
-            font-size: 35px;
-        }
-
-        .project-status-tag {
-            padding: 3px;
-            background-color: rgb(20, 20, 20);
-            font-size: 15px;
-            border-radius: 4px;
-        }
-
-        .project-status-tag:hover {
-            font-size: 20px;
-            padding: 5px;
-        }
-
-        .project-status-container {
-            margin: 10px 0px;
-        }
-
-        .project-status-active {
-            background-color: rgb(0, 201, 0);
-        }
-
-        .project-status-rewriten {
-            background-color: rgb(255, 170, 0);
-        }
-
-        @media (max-width:1000px) {
-            .project-list {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
-
-        @media (max-width:600px) {
-            .project-list {
-                grid-template-columns: 1fr;
-            }
-        }
-        
-    </style>
-</head>
-<body>
-    <p class="portofolio-title">Andreiplsno's cool ass portofolio<p>
-    <p>I am a anti-furry web developer (mostly backend but i wanna do full stack) and i am training to become a cybersecurity researcher!</p>
-
-    <p class="shit-i-created">Shit i've created:</p>
-    <div class="project-list">
-        <div class="project" id="af-forums" onclick="AfForums()">
-            <p class="project-title">Anti-furry forums</p>
-            <p class="project-description">Anti-furry forums is a open source forums page dedicated to anti-furries:</p>
-            <a class="project-link" href="https://forums.af-comms.net/">https://forums.af-comms.net/</a>
-            <p class="project-status">Status:</p> 
-            <div class="project-status-container">
-                <span class="project-status-tag project-status-active">Active</span> <span class="project-status-tag project-status-rewriten">Being Re-written...</span>
-        </div>
-    </div>
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
     <script>
-        function AfForums() {
-            document.location.href = "projects/anti-furry-forums.html"
+        consoleItems = [
+            "<p>admin@ip-127-0-0-1:~$</p>",
+            "<p>admin@ip-127-0-0-1:~$ python showcase.py</p>",
+            "<p>Andreiplsno is a right-wing anti-furry coder</p>",
+            "<p>He is a cybersecurity/tech enthusiast, he also posseses</p>",
+            "<p>posseses graphic design skills and video editing skills.</p>",
+            "<p>Andreiplsno owns anti-furry forums</p>",
+            "<p>Andreiplsno owns the anti-furry network</p>",
+            "<p>Hire me or you're gay :)</p>"
+        ]
+
+        i = 0
+        $(document).ready(() => {
+            setInterval(() => {
+                if (i > 1) {
+                    $("#showcase").html(
+                        $("#showcase").html() +
+                        consoleItems[i]
+                    )
+                } else {
+                    $("#showcase").html(consoleItems[i])
+                }
+                console.log(i)
+                if (i< consoleItems.length - 1) {
+                    i++
+                }
+            },1000)
+        })
+
+        function redirect(redirectURL) {
+            window.location.href = redirectURL;
         }
     </script>
+</head>
+<body>
+    <div id="section-1" class="section">
+        <div id="namebox">
+            <h1 id="name-is">Hello my name is</h1>
+            <h1 id="andreiplsno">ANDREIPLSNO</h1>
+        </div>
+        <div id="showcase-box">
+            <div id="showcase">
+                <!--
+                <p>admin@ip-127-0-0-1:~$ python showcase.py</p>
+                <p>Andreiplsno is a right-wing anti-furry coder</p>
+                <p>He is a cybersecurity/tech enthusiast, he also posseses</p>
+                <p>posseses graphic design skills and video editing skills.</p>
+                <p>Andreiplsno owns anti-furry forums</p>
+                <p>Andreiplsno owns the anti-furry network</p>
+                <p>________________________________________________________</p>
+                -->
+            </div>
+        </div>
+    </div>
+    <div id="section-2" class="section">
+        <div class="explain">
+            <h1>I know tech stuff:</h1>
+            <p>- Web development</p>
+            <p>- Pentesting</p>
+            <p>- OSINT</p>
+            <p>- Discord Bot Creation</p>
+            <p>- Roblox Scripting</p>
+            <p>- Video Editing</p>
+            <p>- Image Editing</p>
+            <p>- Music Production</p>
+        </div>
+        <div class="explain">
+            <h1>What programing languages i know:</h1>
+            <p>- Python</p>
+            <p>- Javascript</p>
+            <p>- C++</p>
+            <p>- LUAu (Roblox Lua)</p>
+        </div>
+    </div>
+    <div id="section-3" class="section">
+        <h1>Here are some projects of mine:</h1>
+        <div id="projectHolder">
+            <div id="project">
+                <h2>Anti-furry forums</h2>
+                <p>Anti-furry forums is a form page dedicated for the anti-furry community.</p>
+                <button onclick="redirect('https://forums.af-comms.net')">
+                    Take me there.
+                </button>
+            </div>
+            <div id="project">
+                <h2>Void Fingerprinter</h2>
+                <p>Void fingerprinter is a web fingerprinting tool that helps identify tech stacks used.</p>
+                <button onclick="redirect('https://github.com/andboss25/Void-Fingerprinter')">
+                    Take me there.
+                </button>
+            </div>
+        </div>
+    </div>
 </body>
 </html>

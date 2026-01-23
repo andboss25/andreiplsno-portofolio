@@ -1,0 +1,132 @@
+
+/* Main style */
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+h1,h2,h3,h4,p {
+    margin: 0px;
+    padding: 0px;
+}
+
+.section {
+    width: 100vw;
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Section 1 specifics */
+
+#section-1 {
+    padding: 0px 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-image: linear-gradient(rgb(0, 0, 0),rgb(126, 0, 0));
+}
+
+#section-1 #namebox {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    padding: 20px;
+    text-shadow: #000000 1px 0 10px;
+}
+
+#section-1 #andreiplsno{
+    font-size: 100px;
+}
+
+#section-1 #showcase-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#section-1 #showcase{
+    z-index: 1;
+    border-radius: 5%;
+    background-color: rgb(0, 0, 0);
+    box-shadow: 0 0 50px 0px black;
+    width:35vw;
+    height: 35vw;
+    color:  green;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 10px;
+    overflow: hidden;
+}
+
+/* Section 2 specifics */
+
+#section-2 {
+    background-image: linear-gradient(rgb(126, 0, 0),black);
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    justify-content: center;
+}
+
+#section-2 .explain {
+    text-shadow: #000000 1px 0 10px;
+    display: grid;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+#section-2 .explain h1 {
+    font-size: 40px
+}
+
+#section-2 .explain p {
+    font-size: 40px;
+    transition: all 0.25s;
+}
+
+#section-2 .explain p:hover {
+    font-size: 50px;
+}
+
+#section-2 .explain p:hover{
+    color: rgb(176, 176, 176);
+}
+
+/* Section 3 specifics */
+
+#section-3 {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+#section-3 #projectHolder {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 10px;
+    width: 90vw;
+    gap: 10px;
+}
+
+#section-3 #projectHolder #project {
+    text-align: center;
+    height: 100px;
+    background-color: rgb(18, 18, 18);
+    border-radius: 15px;
+    padding: 10px;
+}
+
+#section-3 #projectHolder #project button {
+    font-size: large;
+    background-color: white;
+    padding: 5px;
+}
