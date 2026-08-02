@@ -6,39 +6,28 @@
     <link rel="stylesheet" href="style.css">
     <title>Document</title>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="terminal.js"></script>
     <script>
         consoleItems = [
             "<p>admin@ip-127-0-0-1:~$</p>",
             "<p>admin@ip-127-0-0-1:~$ python showcase.py</p>",
-            "<p>Andreiplsno is a right-wing anti-furry coder</p>",
+            "<p>Andreiplsno is a romanian coder.</p>",
             "<p>He is a cybersecurity/tech enthusiast, he also posseses</p>",
-            "<p>posseses graphic design skills and video editing skills.</p>",
-            "<p>Andreiplsno owns anti-furry forums</p>",
-            "<p>Andreiplsno owns the anti-furry network</p>",
+            "<p>graphic design skills and video editing skills.</p>",
+            "<p>Andreiplsno made quite a few programs...</p>",
+            "<p>Andreiplsno does not publish everything he makes!</p>",
             "<p>Hire me or you're gay :)</p>"
         ]
 
         i = 0
         $(document).ready(() => {
-            setInterval(() => {
-                if (i > 1) {
-                    $("#showcase").html(
-                        $("#showcase").html() +
-                        consoleItems[i]
-                    )
-                } else {
-                    $("#showcase").html(consoleItems[i])
-                }
-                console.log(i)
-                if (i< consoleItems.length - 1) {
-                    i++
-                }
-            },1000)
+            terminalSetup( 'showcase', consoleItems )
         })
 
         function redirect(redirectURL) {
             window.location.href = redirectURL;
         }
+
     </script>
 </head>
 <body>
@@ -50,12 +39,7 @@
         <div id="showcase-box">
             <div id="showcase">
                 <!--
-                <p>admin@ip-127-0-0-1:~$ python showcase.py</p>
-                <p>Andreiplsno is a right-wing anti-furry coder</p>
-                <p>He is a cybersecurity/tech enthusiast, he also posseses</p>
-                <p>posseses graphic design skills and video editing skills.</p>
-                <p>Andreiplsno owns anti-furry forums</p>
-                <p>Andreiplsno owns the anti-furry network</p>
+                <p>admin@ip-127-0-0-1:~$ cool stuff here!</p>
                 <p>________________________________________________________</p>
                 -->
             </div>
@@ -64,11 +48,9 @@
     <div id="section-2" class="section">
         <div class="explain">
             <h1>I know tech stuff:</h1>
-            <p>- Web development</p>
+            <p>- Coding</p>
             <p>- Pentesting</p>
             <p>- OSINT</p>
-            <p>- Discord Bot Creation</p>
-            <p>- Roblox Scripting</p>
             <p>- Video Editing</p>
             <p>- Image Editing</p>
             <p>- Music Production</p>
@@ -83,10 +65,11 @@
     </div>
     <div id="section-3" class="section">
         <h1>Here are some projects of mine:</h1>
+        <p>A lot of these are unfinished!</p>
         <div id="projectHolder">
             <div id="project">
-                <h2>Anti-furry forums</h2>
-                <p>Anti-furry forums is a form page dedicated for the anti-furry community.</p>
+                <h2>My forums page</h2>
+                <p>For now this is deprecated.</p>
                 <button onclick="redirect('https://forums.af-comms.net')">
                     Take me there.
                 </button>
@@ -98,7 +81,35 @@
                     Take me there.
                 </button>
             </div>
+            <div id="project">
+                <h2>YAW-CPT</h2>
+                <p>Yet another web-crawler pentesting tool</p>
+                <button onclick="redirect('https://github.com/andboss25/YAW-CPT')">
+                    Take me there.
+                </button>
+            </div>
+            <div id="project">
+                <h2>Toy wsgi library</h2>
+                <p>Toy wsgi library, has a few features</p>
+                <button onclick="redirect('https://github.com/andboss25/COOL-WSGI')">
+                    Take me there.
+                </button>
+            </div>
+            <div id="project">
+                <h2>World in flames</h2>
+                <p>Game like HOI4 (but about diffrent political parties)</p>
+                <p style="color:yellow">WORKING ON IT!</p>
+                <p>Comming soon...</p>
+            </div>
         </div>
+        <h2>I do have a lot of ideas too...</h2>
+    </div>
+    <div id="footer">
+        <h2>Contact me on:</h2>
+        <span>Discord: andreiplsno_alt_2 |</span>
+        <span>YouTube: @andreiplsno </span>
+        <p style="margin-top: 10px;">I love cats &lt3</p> 
+        <img src="svgs/cat1.svg"  id="cat">
     </div>
 </body>
 </html>

@@ -28,7 +28,7 @@ h1,h2,h3,h4,p {
     padding: 0px 10px;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    background-image: linear-gradient(rgb(0, 0, 0),rgb(126, 0, 0));
+    background-image: linear-gradient(rgb(0, 0, 0),blue);
 }
 
 #section-1 #namebox {
@@ -64,10 +64,22 @@ h1,h2,h3,h4,p {
     overflow: hidden;
 }
 
+@media screen and (max-width: 1000px) {
+    #section-1 #andreiplsno {
+        font-size: 50px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    #section-1 #showcase {
+        display: none;
+    }
+}
+
 /* Section 2 specifics */
 
 #section-2 {
-    background-image: linear-gradient(rgb(126, 0, 0),black);
+    background-image: linear-gradient(blue,black);
     display: grid;
     grid-template-columns: 1fr 2fr;
     align-items: center;
@@ -120,13 +132,58 @@ h1,h2,h3,h4,p {
 #section-3 #projectHolder #project {
     text-align: center;
     height: 100px;
-    background-color: rgb(18, 18, 18);
+    background-color: black;
     border-radius: 15px;
-    padding: 10px;
+    padding: 20px;
+    border: solid;
+    border-width: 1px;
 }
 
 #section-3 #projectHolder #project button {
     font-size: large;
+    border: none;
     background-color: white;
     padding: 5px;
+    transition: all 0.25s;
+    margin-top: 10px;
+}
+
+#section-3 #projectHolder #project button:hover {
+    font-size: larger;
+}
+
+#section-3 #projectHolder #project button:active {
+    opacity: 0.25;
+}
+
+/* Footer and stuff */
+#footer {
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    background-color: #000000;
+    z-index: 2;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+
+    border: solid;
+    border-color: white;
+    border-radius: 15px;
+    border-width: 1px;
+}
+
+#cat {
+    transition: all 0.25s ease-out;
+    width: 50px;
+    height: 50px;
+    content: url("svgs/cat1.svg");
+}
+
+#cat:hover {
+    cursor: grab;
+    width: 100px;
+    height: 100px;
+    content: url("svgs/cat2.svg");
 }
